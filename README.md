@@ -4,7 +4,9 @@ A desktop music player in pixel pink, for your own files and for YouTube links: 
 song, offline copies, listening stats, mini players, and an endless radio made from your taste. Written in Rust, with
 [egui](https://github.com/emilk/egui) drawing the window and [mpv](https://mpv.io) playing the music.
 
-## Get it
+## Download
+
+**[Download Songfinite 1.40.1 for Windows](https://github.com/Shaddyprogramming/Songfinite-win64.exe/releases/download/v1.40.1/SongfiniteSetup-1.40.1.exe)** (Windows 10 and 11, 64-bit)
 
 Run `SongfiniteSetup-1.40.1.exe`. It needs no administrator, and asks where Songfinite should live. The playback engine and
 yt-dlp are inside. Songfinite offers to fetch the two other helper programs, for YouTube and for HD copies, when it starts.
@@ -64,8 +66,8 @@ It leaves this in `bin`:
   Songfinite then offers to fetch them on its first start.
 - `--quiet` behind the setup or the uninstaller does it without a window, in the folder where Songfinite is or the usual one.
 - Uninstalling keeps your songs, playlists and stats, unless you tick that they should go as well.
-- The version is the one in `Cargo.toml`. That is the only place to change it for the app and the setup; the web pages have
-  their own, see below.
+- The version is the one in `Cargo.toml`. That is the only place to change it for the app and the setup; the web pages and the
+  download link in this file have their own.
 
 ## Signing in with Google
 
