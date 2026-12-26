@@ -6,7 +6,7 @@ song, offline copies, listening stats, mini players, and an endless radio made f
 
 ## Download
 
-**[Download Songfinite 1.40.3 for Windows](https://github.com/Shaddyprogramming/Songfinite-win64.exe/releases/download/v1.40.3/Songfinite.Setup.exe)** (Windows 10 and 11, 64-bit)
+**[Download Songfinite 1.41.2 for Windows](https://github.com/Shaddyprogramming/Songfinite-win64.exe/releases/download/v1.41.2/Songfinite.Setup.exe)** (Windows 10 and 11, 64-bit)
 
 Run `Songfinite Setup.exe`. It needs no administrator, and asks where Songfinite should live. The playback engine and
 yt-dlp are inside. Songfinite offers to fetch the two other helper programs, for YouTube and for HD copies, when it starts.
@@ -116,6 +116,7 @@ learns your taste from what you play, or from the YouTube sign-in of a browser o
 | `Ctrl+F` | search |
 | `Ctrl+L`, `Ctrl+I` | the lyrics library, the listening stats |
 | `Ctrl+M`, `Ctrl+Shift+L` | the mini player, the floating lyrics |
+| `Ctrl` + wheel | makes the mini player larger or smaller, like pulling its edges |
 | `Ctrl+T`, `Ctrl+,` | day or night, the settings |
 | `Up`, `Down`, `Page Up`, `Page Down`, `Home`, `End` | go through the songs; with `Shift`, pick all on the way |
 | `Enter`, `Shift+F10` | play the song, open its menu |
@@ -180,7 +181,7 @@ of `crates\core\tests\plays.rs` says how.
 `index.html`, `privacy.html` and `terms.html` are the home page. Every installed Songfinite looks at the `songfinite-version`
 and `songfinite-download` lines at the top of `index.html` each time it opens, and fetches the setup from there. So:
 
-1. Make a release on GitHub with the tag `v` and the version, such as `v1.40.3`, and put `Songfinite Setup.exe` in it. GitHub
+1. Make a release on GitHub with the tag `v` and the version, such as `v1.41.2`, and put `Songfinite Setup.exe` in it. GitHub
    turns the space into a dot, so its link ends in `Songfinite.Setup.exe`.
 2. Try that link in a browser.
 3. Put the pages online after that, with the new version and link in them.
